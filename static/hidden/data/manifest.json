@@ -1,0 +1,7 @@
+{
+  "version": "2026-12-03",
+  "note": "Auto-load master database",
+  "papers": [
+    "GPSC_PYQ_MASTER.json"
+  ]
+}
