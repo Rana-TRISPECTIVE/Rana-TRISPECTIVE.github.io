@@ -4,3 +4,9 @@ resources/
 hugo_stats.json
 *.crdownload
 .directory
+
+# Hugo auto-generated files
+public/
+resources/
+hugo_stats.json
+.hugo_build.lock
